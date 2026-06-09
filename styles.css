@@ -113,6 +113,25 @@ a:hover {
     color: var(--link-hover);
 }
 
+.cta {
+    margin: 1.25rem 0 0;
+}
+
+.book-button {
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    border-radius: 8px;
+    background: var(--link);
+    color: var(--bg);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.book-button:hover {
+    background: var(--link-hover);
+    color: var(--bg);
+}
+
 @media (max-width: 600px) {
     main {
         padding: 2rem 1rem 2.25rem;
